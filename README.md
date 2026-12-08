@@ -6,7 +6,7 @@ The examples address two questions. Can the prescribed data be interpolated by a
 
 ## Run an example
 
-Download any one of the three notebooks below, open it in Wolfram Mathematica and select **Evaluation → Evaluate Notebook**. Each notebook includes its own definitions in the first, collapsed section. No additional packages or data files are needed. The input cells use exact integers and fractions. Each check prints `PASS` or reports the expected and computed values.
+Download any one of the three notebooks below, open it in Wolfram Mathematica and select **Evaluation → Evaluate Notebook**. Each notebook includes its own definitions in the first, collapsed section. No additional packages or data files are needed. The input cells use exact integers and fractions. 
 
 | Notebook | Manuscript | Main computation |
 | --- | --- | --- |
