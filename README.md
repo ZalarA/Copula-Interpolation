@@ -1,6 +1,6 @@
 # A linear programming approach to finite copula interpolation
 
-Mathematica notebooks accompanying the paper by **Matjaž Omladič, Martin Vuk and Aljaž Zalar**. The numbering follows the revised manuscript.
+Mathematica notebooks accompanying the paper by **Matjaž Omladič, Martin Vuk and Aljaž Zalar**. 
 
 The examples address two questions. Can the prescribed data be interpolated by a copula? If interpolation fails, can we exhibit a combination of elementary cells that proves infeasibility?
 
