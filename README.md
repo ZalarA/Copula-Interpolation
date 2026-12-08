@@ -45,14 +45,3 @@ For the same three points, the Section 5 notebook uses all choices of active coo
 | 2 | $108\times64$ | $0$ | Feasible |
 | 3 | $27\times64$ | $-1/32$ | Infeasible |
 
-## Wolfram Language source
-
-The [src](src) directory contains the plain-text versions of the calculations. [Common.wl](src/Common.wl) defines the grid, incidence matrices, extremal envelopes, support function and the linear program (4.33). Each script loads this file relative to its own location. With WolframScript installed, run the following commands from the repository root.
-
-```sh
-wolframscript -file src/Example-Section-4.wl
-wolframscript -file src/Example-4-8.wl
-wolframscript -file src/Example-Section-5.wl
-```
-
-The [archive](archive) directory preserves the two original notebooks. Their section numbering and computations correspond to an earlier version of the paper.
